@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clon BBVA - Práctica</title>
+    <link rel="stylesheet" href="estilo.css">
+    
+</head>
+<body>
+    <nav class="navbar">
+        <img src="C:\Users\brayhan\Pictures\3233678e309aa728998265f8c785bc83.jpg" alt="BBVA Logo" class="logo">
+        <ul class="nav-links">
+            <li><a href="#">Particulares</a></li>
+            <li><a href="#">Empresas</a></li>
+            <li><a href="#">Ayuda</a></li>
+        </ul>
+        <button class="login-btn">Acceso Clientes</button>
+    </nav>
+
+    <section class="banner">
+        <h1>Cuenta Online sin comisiones</h1>
+        <p>Abre tu cuenta en 5 minutos y lleva el control desde tu móvil.</p>
+        <button class="cta-btn">Abrir cuenta</button>
+    </section>
+
+    <section class="products">
+        <div class="card">
+            <h3>Tarjeta de Débito</h3>
+            <p>Sin comisiones en pagos y retiradas.</p>
+        </div>
+        <div class="card">
+            <h3>Hipotecas</h3>
+            <p>Condiciones exclusivas para clientes.</p>
+        </div>
+    </section>
+
+    <section id="contacto" class="formulario">
+
+        <h2>Contactanos</h2>
+
+        <form action="" id="formulario">
+            <input type="text" id="nombre" placeholder="Nombre completo" required />
+            <textarea name="" id="mensaje" placeholder="Cual es tu consulta"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>2025 - Sitio educativo realizado por aprendiz SENA</p>
+    </footer>
+
+    <script>
+        document.getElementById("formulario").addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const nombre = document.getElementById("nombre").value;
+                const mensaje = document.getElementById("mensaje").value;
+
+                alert(`!Gracias por el mensaje`)
+            }
+        )
+    </script>
+</body>
+</html>

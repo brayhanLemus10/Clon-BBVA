@@ -1,0 +1,131 @@
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+section {
+    min-height: calc(480px - 160px);
+}
+/* Barra de navegación */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #004481; /* Azul BBVA */
+    color: white;
+}
+
+.logo {
+    height: 40px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    color: aqua;
+    transition: color 0,3s ease;
+}
+
+.login-btn {
+    background-color: #f7931e; /* Naranja BBVA */
+    border: none;
+    padding: 0.5rem 1rem;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Banner */
+.banner {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 3rem;
+}
+
+.cta-btn {
+    background-color: #f7931e;
+    border: none;
+    padding: 0.8rem 2rem;
+    color: white;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Tarjetas de productos */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    width: 200px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    background-color: #004481;
+    padding: 1rem 2rem;
+    color: white;
+
+}
+
+.formulario h2 {
+    color: #004481;
+    text-align: center;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: auto;
+}
+
+textarea,
+input {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px #004481;
+    background-color: #c4dafa;
+    color: black;
+}
+
+button {
+    padding: 12px;
+    background-color: #004481;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0,3s ease;
+}
+
+button:hover {
+    background-color: #0066cc;
+}
